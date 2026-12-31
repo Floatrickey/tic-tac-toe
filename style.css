@@ -8,8 +8,8 @@ body {
   display: grid;
   grid-template-rows: 1fr auto;
   place-items: center;
-  background: #9FC2FF;
-  color: #172033;
+  background: #141A22;
+  color: #E7ECEF;
   font-family: Arial, Helvetica, sans-serif; 
 }
 
@@ -17,15 +17,16 @@ body {
   width: min(90vw, 360px);
   padding: 28px;
   border-radius: 18px;
-  background: #BCCFFF;
-  box-shadow: 0 12px 32px rgb(15 23 42 / 12%);
+  background: #222B36;
+  box-shadow: 0 12px 32px rgb(20 26 34 / 35%);
   text-align: center;
 }
 
 .footer {
   width: 100%;
   padding: 12px 16px;
-  background: #DCE3FF;
+  background: #222B36;
+  color: #E7ECEF;
   text-align: center;
 }
 
@@ -37,7 +38,7 @@ h1 {
 #status {
   min-height: 24px;
   margin: 12px 0 18px;
-  color: #475569;
+  color: #E7ECEF;
 }
 
 .papan {
@@ -50,15 +51,16 @@ h1 {
   aspect-ratio: 1;
   border: 0;
   border-radius: 12px;
-  background: #e2e8f0;
-  color: #2563eb;
+  background: #E7ECEF;
+  color: #141A22;
   font-size: 2.5rem;
   font-weight: bold;
   cursor: pointer;
 }
 
 .cell:hover:enabled{
-  background: #DCE3FF;
+  background: #79A9A3;
+  color: #141A22;
 }
 
 .cell:disabled{
@@ -70,8 +72,8 @@ h1 {
   padding: 10px 18px;
   border: 0;
   border-radius: 8px;
-  background: #2563eb;
-  color: #ffffff;
+  background: #79A9A3;
+  color: #141A22;
   font-size: 1rem;
   cursor: pointer;
 }
@@ -79,7 +81,7 @@ h1 {
 /* Gelapkan tombol sedikit saat pointer berada di atasnya. */
 #restart:hover,
 #change-mode:hover {
-  background: #1d4ed8;
+  background: #E7ECEF;
 }
 
 .game-action {
@@ -94,14 +96,14 @@ h1 {
   padding: 10px 14px;
   border: 0;
   border-radius: 8px;
-  background: #2563eb;
-  color: #ffffff;
+  background: #79A9A3;
+  color: #141A22;
   font-size: 1rem;
   cursor: pointer;
 }
 
 .menu button:hover {
-  background: #1d4ed8;
+  background: #E7ECEF;
 }
 
 .papan[hidden],
