@@ -1,0 +1,112 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  grid-template-rows: 1fr auto;
+  place-items: center;
+  background: #9FC2FF;
+  color: #172033;
+  font-family: Arial, Helvetica, sans-serif; 
+}
+
+.game {
+  width: min(90vw, 360px);
+  padding: 28px;
+  border-radius: 18px;
+  background: #BCCFFF;
+  box-shadow: 0 12px 32px rgb(15 23 42 / 12%);
+  text-align: center;
+}
+
+.footer {
+  width: 100%;
+  padding: 12px 16px;
+  background: #DCE3FF;
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 2rem;
+}
+
+#status {
+  min-height: 24px;
+  margin: 12px 0 18px;
+  color: #475569;
+}
+
+.papan {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.cell{
+  aspect-ratio: 1;
+  border: 0;
+  border-radius: 12px;
+  background: #e2e8f0;
+  color: #2563eb;
+  font-size: 2.5rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.cell:hover:enabled{
+  background: #DCE3FF;
+}
+
+.cell:disabled{
+  cursor: not-allowed;
+}
+
+#restart,
+#change-mode {
+  padding: 10px 18px;
+  border: 0;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+/* Gelapkan tombol sedikit saat pointer berada di atasnya. */
+#restart:hover,
+#change-mode:hover {
+  background: #1d4ed8;
+}
+
+.game-action {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.menu button {
+  margin: 8px 4px 0;
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.menu button:hover {
+  background: #1d4ed8;
+}
+
+.papan[hidden],
+#menu[hidden],
+#mode-options[hidden],
+.game-action[hidden] {
+  display: none;
+}

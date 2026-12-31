@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <main class="game">
+    <h1>Tic Tac Toe</h1>
+    <div id="menu" class="menu">
+      <button id="play" type="button">Play</button>
+      <div id="mode-options" hidden>
+        <button id="player-mode" type="button">Player vs Player</button>
+        <button id="computer-mode" type="button">Player vs Computer</button>
+      </div>
+    </div>
+
+    <p id="status" aria-live="polite">Tekan Play Untuk Memulai Permainan</p>
+
+    <section class="papan" aria-label="Papan Tic Tac Toe" hidden>
+      <button class="cell" aria-label="Kotak 1"></button>
+      <button class="cell" aria-label="Kotak 2"></button>
+      <button class="cell" aria-label="Kotak 3"></button>
+      <button class="cell" aria-label="Kotak 4"></button>
+      <button class="cell" aria-label="Kotak 5"></button>
+      <button class="cell" aria-label="Kotak 6"></button>
+      <button class="cell" aria-label="Kotak 7"></button>
+      <button class="cell" aria-label="Kotak 8"></button>
+      <button class="cell" aria-label="Kotak 9"></button>
+    </section>
+
+    <div id="game-action" class="game-action" hidden>
+      <button id="restart" type="button">Mulai Ulang</button>
+      <button id="change-mode" type="button">Ganti Mode</button>
+    </div>
+  </main>
+  <footer class="footer">Copyright By Floatrickey © 2026 </footer>
+  <script src="script.js"></script>
+</body>
+</html>
